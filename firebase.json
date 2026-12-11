@@ -30,6 +30,10 @@
       {
         "source": "/iptv-viewer/delete-data",
         "destination": "/iptv-viewer/delete-data.html"
+      },
+      {
+        "source": "/skydrop/privacy",
+        "destination": "/skydrop/privacy.html"
       }
     ],
     "headers": [

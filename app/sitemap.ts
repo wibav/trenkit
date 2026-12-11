@@ -21,6 +21,8 @@ export default function sitemap(): MetadataRoute.Sitemap {
     // de privacidad y una URL de eliminación de datos propias de la app).
     { path: "/iptv-viewer/privacy", changeFrequency: "yearly", priority: 0.3 },
     { path: "/iptv-viewer/delete-data", changeFrequency: "yearly", priority: 0.3 },
+    // Política de privacidad del juego Skydrop Brigade (com.trenkit.skydrop).
+    { path: "/skydrop/privacy", changeFrequency: "yearly", priority: 0.3 },
   ];
 
   return routes.map(({ path, changeFrequency, priority }) => ({
